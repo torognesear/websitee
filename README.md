@@ -1,7 +1,7 @@
-# Boleto Validator
+# Algorithmic
 
-[![Build Status](https://travis-ci.org/Tagliatti/Boleto-Validator-PHP.svg?branch=master)](https://travis-ci.org/Tagliatti/Boleto-Validator-PHP)
-[![Coverage Status](https://img.shields.io/codecov/c/github/Tagliatti/Boleto-Validator-PHP.svg)](https://codecov.io/github/Tagliatti/Boleto-Validator-PHP)
+[![Build Status](https://travis-ci.org/Tagliatti/Algorithmic.svg?branch=master)](https://travis-ci.org/Tagliatti/Algorithmic)
+[![Coverage Status](https://img.shields.io/codecov/c/github/Tagliatti/Algorithmic.svg)](https://codecov.io/github/Tagliatti/Algorithmic)
 [![Latest Stable Version](https://poser.pugx.org/Tagliatti/Boleto-Validator/version.svg)](https://packagist.org/packages/Tagliatti/Boleto-Validator)
 [![Latest Unstable Version](https://poser.pugx.org/Tagliatti/Boleto-Validator/v/unstable.svg)](https://packagist.org/packages/Tagliatti/Boleto-Validator)
 [![License](https://poser.pugx.org/tagliatti/boleto-validator/license)](https://packagist.org/packages/Tagliatti/Boleto-Validator)
