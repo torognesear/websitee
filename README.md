@@ -1,4 +1,4 @@
-# OpenAI
+# AI_doctorate
 
 [![Build Status](https://travis-ci.org/Tagliatti/Algorithmic.svg?branch=master)](https://travis-ci.org/Tagliatti/Algorithmic)
 [![Coverage Status](https://img.shields.io/codecov/c/github/Tagliatti/Algorithmic.svg)](https://codecov.io/github/Tagliatti/Algorithmic)
